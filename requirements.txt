@@ -1,7 +1,7 @@
 beautifulsoup4==4.14.3
 alpaca-py==0.43.4
 backtesting==0.6.5
-certifi==2026.2.25
+certifi==2026.11.20
 cffi==2.0.0
 charset-normalizer==3.4.5
 curl_cffi==0.13.0
